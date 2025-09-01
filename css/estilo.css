@@ -1,0 +1,64 @@
+/* Estilo simples para o trabalho (HTML + CSS) */
+/* Comentários curtos para explicar partes importantes. */
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* Fonte e cores básicas */
+body { font-family: Arial, Helvetica, sans-serif; background: #f4f4f4; color: #222; }
+
+/* Largura máxima simples */
+.container { width: 960px; max-width: 95%; margin: 0 auto; }
+
+/* Cabeçalho e menu */
+header { background: #8b04bc; color: #fff; padding: 10px 0; }
+.brand { font-weight: bold; }
+
+/* Menu horizontal usando inline-block (bem iniciante) */
+nav ul { list-style: none; margin-top: 8px; }
+nav li { display: inline-block; margin-right: 6px; }
+nav a {
+  color: #fff; text-decoration: none; padding: 6px 10px; border-radius: 4px;
+}
+
+/* Estados de link na ordem: link, visited, hover, active */
+nav a:link { color: #fff; }
+nav a:visited { color: #e6e6e6; }
+nav a:hover { background: rgba(255,255,255,0.2); }
+nav a:active { outline: 1px dotted #fff; }
+
+/* Marcar a página atual no menu */
+nav a.ativo { background: rgba(255,255,255,0.25); }
+
+/* Área principal e títulos */
+main { background: #fff; border: 1px solid #ddd; padding: 16px; margin: 16px 0; }
+h1 { font-size: 22px; margin-bottom: 10px; }
+h2 { font-size: 18px; margin: 12px 0 8px; }
+p { margin: 8px 0; line-height: 1.5; }
+
+/* Listas */
+ul { margin-left: 18px; }
+li { margin: 6px 0; }
+
+/* Tabelas simples com semântica */
+table { border-collapse: collapse; width: 100%; margin-top: 8px; }
+caption { text-align: left; font-weight: bold; padding: 6px 0; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+thead th { background: #f1f1f1; }
+tfoot td { background: #fafafa; font-size: 14px; color: #555; }
+
+/* Formulário básico */
+label { display: block; margin-top: 10px; font-weight: bold; }
+input, textarea, select {
+  width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px; margin-top: 4px;
+}
+textarea { min-height: 120px; }
+.grupo-inline { margin-top: 8px; }
+.grupo-inline label { display: inline-block; margin-right: 12px; font-weight: normal; }
+button {
+  margin-top: 10px; background: #0e4c92; color: #fff; border: 0;
+  padding: 8px 12px; border-radius: 4px; cursor: pointer;
+}
+button:hover { opacity: 0.9; }
+
+/* Rodapé */
+footer { background: #fff; border-top: 1px solid #ddd; color: #555; padding: 10px 0; font-size: 14px; }

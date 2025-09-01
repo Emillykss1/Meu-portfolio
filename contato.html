@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Meu Portfólio - Contato</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/estilo.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">Meu Portfólio</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="formacao.html">Formação</a></li>
+          <li><a href="portfolio.html">Portfólio</a></li>
+          <li><a class="ativo" href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Contato</h1>
+    <!-- Formulário só visual, sem envio real -->
+    <form>
+      <!-- Campo de texto -->
+      <label for="nome">Nome</label>
+      <input id="nome" type="text" placeholder="Seu nome">
+
+      <!-- E-mail -->
+      <label for="email">E-mail</label>
+      <input id="email" type="email" placeholder="seu@email.com">
+
+      <!-- Select simples -->
+      <label for="assunto">Assunto</label>
+      <select id="assunto">
+        <option value="duvida">Dúvida</option>
+        <option value="sugestao">Sugestão</option>
+        <option value="outro">Outro</option>
+      </select>
+
+      <!-- Radio: preferência de contato -->
+      <div class="grupo-inline">
+        <span style="display:block; margin-top:10px; font-weight:bold;">Preferência de contato</span>
+        <label><input type="radio" name="pref" value="email"> E-mail</label>
+        <label><input type="radio" name="pref" value="whats"> WhatsApp</label>
+      </div>
+
+      <div class="grupo-inline">
+        <label><input type="checkbox"> Aceito receber novidades por e-mail</label>
+      </div>
+
+      <label for="mensagem">Mensagem</label>
+      <textarea id="mensagem" placeholder="Escreva mensagem"></textarea>
+
+      <button type="button">Enviar</button>
+    </form>
+  </main>
+
+  <footer>
+    <div class="container">© 2025 • Meu Portfólio</div>
+  </footer>
+</body>
+</html>
